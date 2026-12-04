@@ -22,8 +22,8 @@ SRC_URI = "git://github.com/Cisco-Talos/clamav;branch=rel/1.4;protocol=https \
            file://tmpfiles.clamav \
            "
 
-# ClamAV version 1.4.6
-SRCREV = "f6d84be3c0048deb15c54d67e140dae062e5b82b"
+# ClamAV version 1.4.7
+SRCREV = "664452aed0a0e53f1c5cd9cdda0f4f4b5714c292"
 
 COMPATIBLE_HOST:libc-musl:class-target = "null"
 # As of 1.4.3 compilation is broken on 32-bit platforms
